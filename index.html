@@ -12,11 +12,10 @@
 <meta name="twitter:site" content="@prati_eek">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#10202C">
-<!-- After publishing, replace YOUR-USERNAME and YOUR-REPO below with your real GitHub Pages address -->
-<link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO/">
-<meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/">
-<meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/og-image.png">
-<meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/og-image.png"><text y='.9em' font-size='90'>🧭</text></svg>">
+<link rel="canonical" href="https://pratieeek.github.io/meridian-ledger/">
+<meta property="og:url" content="https://pratieeek.github.io/meridian-ledger/">
+<meta property="og:image" content="https://pratieeek.github.io/meridian-ledger/og-image.png">
+<meta name="twitter:image" content="https://pratieeek.github.io/meridian-ledger/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -67,5 +66,15 @@
 
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script>
+window.addEventListener("load",function(){
+  if(typeof STORIES==="undefined"||!document.querySelector(".lead")){
+    var d=document.createElement("div");
+    d.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:999;background:#B3261E;color:#fff;padding:12px 16px;border-radius:6px;font:15px/1.5 system-ui,sans-serif";
+    d.textContent="Some site files did not load. In your GitHub repo, check that the css and js folders exist next to index.html and contain style.css, data.js and app.js.";
+    document.body.appendChild(d);
+  }
+});
+</script>
 </body>
 </html>
