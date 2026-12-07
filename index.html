@@ -156,60 +156,246 @@ footer{margin-top:46px;padding:18px 0 40px;border-top:3px double var(--ink);font
 <script>
 /* ===== DAILY CONTENT: edit this part for each new issue (up to "END OF DAILY CONTENT") ===== */
 /* The Meridian Ledger: daily content.
-   Sources: give each story at least one link as [["Name","https://..."],["Name 2","https://..."]].
-   Edit this file for each new issue, then commit. Nothing else needs to change. */
-const ISSUE = 1;
-const ISSUE_DATE = "2026-12-06"; // YYYY-MM-DD, the date printed on the front page
+   Sources: give each story at least one link as [["Name","https://..."]]. */
+const ISSUE = 2;
+const ISSUE_DATE = "2026-12-07"; // YYYY-MM-DD, the date printed on the front page
 const CATS = { geo:"Geopolitics", fin:"Markets and finance", brief:"In brief" };
-
 const LEAD = {
-  tag:"Lead analysis", region:"Middle East · Energy",
-  title:"Hormuz keeps the world’s oil on a short fuse",
-  dek:"Brent has slipped back to the low $90s even as Iran claims new tanker strikes. Traders are watching shipping volumes, not headlines.",
-  body:[
-    "Iran’s Revolutionary Guards said in the first days of December that naval mines hit several tankers in the Strait of Hormuz. Reuters said it could not verify the claims, and no ship was named in most of them.",
-    "Oil still fell. Brent touched about $96 early in the week, then settled near $92 on 4 December, helped by a 3.3 million barrel rise in US crude stocks. The pattern is a market that prices a risk premium but refuses to panic without proof of lost barrels.",
-    "That matters because roughly a fifth of the world’s oil passes through the strait, and Brent is still up by around half this year. A confirmed closure, or an attack on Gulf energy sites, would change the picture within hours.",
-    "What to watch: independent tanker-tracking data on daily transits, any verified ship names, the Houthi strikes on Saudi energy plants, and whether US–Iran talks move beyond repeated rounds that have produced no deal."
+ "tag": "Lead analysis",
+ "region": "United States · Central banks",
+ "title": "The Fed is set to hike into a jobs slump",
+ "dek": "Payrolls fell in November, yet traders see almost no chance of a hold at Wednesday’s meeting.",
+ "body": [
+  "The US economy lost 6,000 jobs in November, against forecasts for a gain of roughly 80,000 to 90,000, according to the report released on 4 December. Unemployment edged down to 4.0%.",
+  "Even so, futures pricing on CME’s FedWatch tool put the odds of a quarter-point increase at the 8–9 December meeting at about 95%, with the rest on a half-point move and none on a hold. A quarter-point hike would lift the policy range from 3.75%–4.00% to 4.00%–4.25%, the second hike of 2026.",
+  "The reason is inflation. Reports cite October inflation at 3.8% and core PCE inflation at 3.3%, with wage growth trailing prices. Governor Christopher Waller has said a core CPI reading near 0.3% could justify considering a half-point hike.",
+  "What to watch: the Fed’s updated rate projections for 2027 (the dot plot), any dissents, and November CPI, which is released on Thursday 10 December, the morning after the decision. A hike into falling payrolls would signal that inflation is the Fed’s priority."
+ ],
+ "read": "4 min read",
+ "sources": [
+  [
+   "ABC News",
+   "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982"
   ],
-  read:"4 min read", sources:[["3News (citing Reuters)","https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"],["TT News","https://www.ttnews.com/articles/oil-prices-fighting-hormuz"],["US EIA","https://www.eia.gov/petroleum/weekly/"],["Wisevoter","https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"]]
+  [
+   "Kalkine",
+   "https://kalkine.com/news/general-news/fed-december-preview-warsh-led-fomc-weighs-rate-hike-after-soft-jobs-data"
+  ],
+  [
+   "24/7 Wall St",
+   "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+  ],
+  [
+   "Babypips",
+   "https://www.babypips.com/news/headline-us-payrolls-fell-fed-rate-hike-locked-in-2026-12-07"
+  ]
+ ]
 };
-
 const STORIES = [
- {cat:"geo",region:"Middle East",title:"US and Iran trade strikes while talks stall",
-  dek:"Washington and Tehran keep talking about an exit, and keep fighting.",
-  body:["Reports describe a US strike on an Iranian missile site on Qeshm Island, and Iranian attacks aimed at Bahrain, while President Pezeshkian says Iran is seeking a diplomatic way out.","The gap between rhetoric and action is the story. Each exchange is calibrated, yet repeated rounds of talks have produced no settlement."],
-  watch:"Any shift from calibrated strikes to attacks on civilian or energy infrastructure, which Iran has threatened.",src:[["Energies Media (US–Iran exchanges)","https://energiesmedia.com/brent-crude-oil-prices-hormuz/"],["3News (citing Reuters)","https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"]]},
- {cat:"geo",region:"Gulf",title:"Houthi strikes put Saudi energy sites in the crossfire",
-  dek:"The conflict is no longer confined to the strait.",
-  body:["Yemen’s Houthis have escalated attacks on Saudi energy plants while Iran keeps up pressure on tanker traffic. Together they stress both the supply and the export routes of the Gulf.","For importers, the risk is cumulative: insurance costs, rerouting and a thinner safety margin in spare capacity."],
-  watch:"Damage assessments at Saudi facilities and war-risk insurance rates for Gulf shipping.",src:[["3News (citing Reuters)","https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls"]]},
- {cat:"geo",region:"Asia-Pacific",title:"US–China: a summit without a settlement",
-  dek:"Autumn talks left the hard questions open.",
-  body:["The World Economic Forum’s September–October review noted that the US–China summit left many questions unresolved, from tariffs to technology controls.","Open questions mean planning risk. Firms and governments are still hedging supply chains rather than assuming a stable truce."],
-  watch:"Export-control updates, tariff schedules and chip supply-chain announcements.",src:[["World Economic Forum","https://www.weforum.org/stories/geo-economics-and-politics/iran-conflict-and-other-geopolitical-stories-to-know-this-month/"]]},
- {cat:"fin",region:"Central banks",title:"The Fed under Warsh: hiking, then waiting",
-  dek:"A rare tightening cycle, a divided committee and a 10-year yield near 5%.",
-  body:["After raising rates in September, the Fed held at 3.75%–4.00% on 28 October. Two officials dissented in favour of another quarter-point hike, and long-term yields stayed near 5%.","Chair Warsh has favoured sparse communication, and the Fed plans fewer decision meetings from 2027. Markets leaned toward a December hike after October, so the next meeting is a real test."],
-  watch:"The December FOMC decision and dissents (confirm the date and outcome before relying on this note), plus the next inflation print.",src:[["Schwab","https://workplace.schwab.com/resource-center/insights/story/fomc-meeting"],["Morningstar","https://www.morningstar.com/markets/what-expect-october-2026-fed-meeting"],["KPMG","https://www.kpmg.com/us/en/articles/2026/october-2026-fed-primer.html"],["XTB","https://www.xtb.com/en/market-analysis/warsh-changes-the-game-fed-catches-its-breath-post-fomc-comment"]]},
- {cat:"fin",region:"Energy and inflation",title:"From the pump to the policy rate",
-  dek:"Oil up about 50% this year is a problem for every central bank.",
-  body:["Higher crude feeds headline inflation, then expectations, then wages. That is why the oil shock and rate decisions belong in the same story.","Importers with weak currencies feel it twice: a bigger import bill and a costlier dollar."],
-  watch:"Fuel price pass-through in CPI releases and any signal that central banks look through the energy spike.",src:[["Energies Media","https://energiesmedia.com/brent-crude-oil-prices-hormuz/"],["KPMG Fed primer","https://www.kpmg.com/us/en/articles/2026/october-2026-fed-primer.html"]]},
- {cat:"fin",region:"India",title:"Why India watches Hormuz as closely as Washington",
-  dek:"A large oil importer is exposed to both the barrel and the dollar.",
-  body:["India buys most of its crude abroad, so a sustained oil price near $90 raises the import bill, pressures the rupee and complicates the RBI’s inflation task.","Foreign portfolio flows also respond to US yields near 5%, which makes emerging markets compete with Treasuries."],
-  watch:"The rupee, foreign investor flows and the RBI’s next policy statement.",src:[["Reserve Bank of India","https://www.rbi.org.in/"],["Energies Media","https://energiesmedia.com/brent-crude-oil-prices-hormuz/"]]},
- {cat:"brief",region:"Oil",title:"OPEC+ rifts and a 2027 surplus",
-  dek:"Standard Chartered warns divisions could weaken the oil floor; ING sees a surplus next year.",body:["The bearish case rests on supply returning and cohesion fraying. The bullish case rests on the strait."],watch:"Quota talks and compliance data.",src:[["Oil & Gas Middle East (ING view)","https://www.oilandgasmiddleeast.com/news/brent-crude-hormuz-opec-iran"],["Wisevoter (Standard Chartered note)","https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"]]},
- {cat:"brief",region:"US data",title:"Crude stocks rise for a fourth week",
-  dek:"The 3.3 million barrel build helped cap the rally.",body:["Rising US inventories are the main reason Hormuz headlines did not push Brent higher."],watch:"Next week’s EIA report.",src:[["US EIA weekly report","https://www.eia.gov/petroleum/weekly/"],["Oil & Gas Middle East","https://www.oilandgasmiddleeast.com/news/brent-crude-hormuz-opec-iran"]]},
- {cat:"brief",region:"Shipping",title:"Hormuz traffic still well below pre-war levels",
-  dek:"One report puts clearances near half of the earlier 17 million barrels a day.",body:["Treat single-source volume figures with care and compare them with tanker-tracking providers."],watch:"Weekly transit counts.",src:[["Wisevoter (single source)","https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"]]}
+ {
+  "cat": "geo",
+  "region": "Europe",
+  "title": "Allies press Moscow to name a date for peace talks",
+  "dek": "Britain, the EU and NATO say they are ready for talks; Russia has yet to agree.",
+  "body": [
+   "After a virtual meeting that included US envoys Jared Kushner and Steve Witkoff, the national security advisers of Britain, France, Germany, Italy and Poland, together with Ukrainian negotiators, called on Russia on 4 December to agree a date and engage meaningfully without further delay.",
+   "The appeal followed a Russian missile strike on residential buildings in Kyiv the same day. In November, US-mediated talks in the UAE produced no breakthrough, and Kyiv has rejected Moscow’s demand that it give up the rest of Donbas. Secretary of State Marco Rubio has voiced doubts about Russia’s commitment."
+  ],
+  "watch": "Whether Russia names a date, the next round of US-mediated talks, and further strikes on Ukrainian infrastructure.",
+  "src": [
+   [
+    "Malay Mail (AFP)",
+    "https://www.malaymail.com/news/world/2026/12/05/uk-eu-and-nato-urge-russia-to-begin-ukraine-peace-talks-without-delay/246006"
+   ],
+   [
+    "Al Jazeera",
+    "https://aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin"
+   ],
+   [
+    "Report.az",
+    "https://report.az/en/other-countries/rubio-voices-doubts-over-russia-s-commitment-to-ukraine-peace-talks"
+   ]
+  ]
+ },
+ {
+  "cat": "geo",
+  "region": "US–China",
+  "title": "Nvidia hearings put chip export controls back on the agenda",
+  "dek": "Lawmakers want tougher rules after the chief executive acknowledged that some chips reached China.",
+  "body": [
+   "Nvidia chief executive Jensen Huang testified in a closed-door House interview on 1 December and publicly before the Senate Banking Committee on 3 December. Lawmakers and news reports say he acknowledged that some of the company’s AI chips were smuggled into China, which he had previously denied. He maintains that Nvidia follows US export law and cannot control the supply chain after a sale.",
+   "Reports say the Justice Department has sent Nvidia subpoenas in related investigations. Members of both parties are calling for stronger controls, and several proposals could be attached to the year-end defence bill."
+  ],
+  "watch": "Whether export-control language is added to the defence bill, any enforcement action, and Beijing’s response.",
+  "src": [
+   [
+    "Axios",
+    "https://axios.com/2026/12/03/jensen-huang-hearing"
+   ],
+   [
+    "OPB",
+    "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/"
+   ],
+   [
+    "Roll Call",
+    "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
+   ],
+   [
+    "Boston Globe",
+    "https://bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing"
+   ]
+  ]
+ },
+ {
+  "cat": "geo",
+  "region": "Middle East",
+  "title": "Blockade squeezes Iran’s oil income",
+  "dek": "Analysts project Iranian crude revenue could reach zero by the end of December.",
+  "body": [
+   "According to a timeline built from NBC News and Kpler reporting, the US imposed a naval blockade on Iranian ports in April, lifted it in June after a memorandum of understanding, and reimposed it on 14 July. Kpler data show Iranian oil on the water outside the blockade fell to zero in mid-October.",
+   "Kpler projects that crude and condensate revenue could reach zero by mid-December, and US officials have pointed to the end of the month. Iran, meanwhile, keeps claiming mine strikes on tankers in Hormuz, which Reuters has said it could not verify."
+  ],
+  "watch": "Signs of Iranian concessions or escalation as revenue runs out, and any change in how the blockade is enforced.",
+  "src": [
+   [
+    "House of Saud (citing Kpler, NBC)",
+    "https://houseofsaud.com/ratcliffe-iran-oil-revenue-december-2026"
+   ],
+   [
+    "Energies Media",
+    "https://energiesmedia.com/brent-crude-oil-prices-hormuz/"
+   ]
+  ]
+ },
+ {
+  "cat": "fin",
+  "region": "Rates and currencies",
+  "title": "A hike with the 10-year near 5%: who feels it",
+  "dek": "Higher US yields tighten conditions for emerging markets, including India.",
+  "body": [
+   "With the Fed funds rate heading to 4.00%–4.25% and the 10-year Treasury yield reported near 5.1%, dollar assets pay more, which pulls capital away from emerging markets.",
+   "For India, the pressure shows up in the rupee and foreign portfolio flows. A stronger dollar also raises the cost of oil imports at a time when oil futures remain about 50% higher than at the start of the year."
+  ],
+  "watch": "The rupee, foreign investor flows and the Reserve Bank of India’s next policy statement.",
+  "src": [
+   [
+    "24/7 Wall St",
+    "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+   ],
+   [
+    "TT News",
+    "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+   ],
+   [
+    "Reserve Bank of India",
+    "https://www.rbi.org.in/"
+   ]
+  ]
+ },
+ {
+  "cat": "fin",
+  "region": "Energy",
+  "title": "Glut forecasts collide with Hormuz risk",
+  "dek": "Supply forecasts point to a surplus, yet oil futures are still about half higher than at the start of the year.",
+  "body": [
+   "The International Energy Agency projects a surplus of about 2 million barrels a day this quarter, and Goldman Sachs has flagged the risk of a glut as far out as 2027. That helps explain why Brent has not spiked despite attacks near Hormuz.",
+   "Bank of America says governments refilling war-depleted strategic reserves could add $10 to $20 a barrel next year. Brent open interest has also fallen to its lowest since September 2024, a sign of thin trading that can exaggerate price moves."
+  ],
+  "watch": "The monthly IEA and OPEC reports, strategic reserve purchases and Hormuz transit data.",
+  "src": [
+   [
+    "Energies Media",
+    "https://energiesmedia.com/brent-crude-oil-prices-hormuz/"
+   ],
+   [
+    "TT News",
+    "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+   ]
+  ]
+ },
+ {
+  "cat": "fin",
+  "region": "OPEC+",
+  "title": "OPEC+ deadlock leaves the oil floor in question",
+  "dek": "A split over output baselines could decide whether prices hold or fall.",
+  "body": [
+   "A report on 1 December described an OPEC+ deadlock, and oil fell sharply that day. Bloomberg Intelligence analysts say slow, disciplined output increases should support prices, but granting higher baselines to preserve unity could push prices lower.",
+   "Producers that want more revenue to fund government spending are the pressure point."
+  ],
+  "watch": "The next OPEC+ meeting, quota compliance and any change to baselines.",
+  "src": [
+   [
+    "Wisevoter",
+    "https://wisevoter.com/world/2026/12/03/oil-rises-us-iran-hormuz-tensions"
+   ],
+   [
+    "TT News",
+    "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+   ]
+  ]
+ },
+ {
+  "cat": "brief",
+  "region": "Middle East",
+  "title": "Israel says it killed a fifth Hamas military chief",
+  "dek": "The Gaza apartment strike came despite the ceasefire, Israel said.",
+  "body": [
+   "Malay Mail reported on 6 December that Israel said it killed a fifth Hamas military chief in an apartment strike in Gaza while the ceasefire remains in place.",
+   "Repeated strikes test the truce and raise the risk of retaliation."
+  ],
+  "watch": "Hamas’s response and whether mediators say the ceasefire still holds.",
+  "src": [
+   [
+    "Malay Mail",
+    "https://www.malaymail.com/news/world/2026/12/06/israel-says-it-killed-fifth-hamas-military-chief-in-gaza-apartment-strike-despite-ceasefire/246218"
+   ]
+  ]
+ },
+ {
+  "cat": "brief",
+  "region": "South Asia",
+  "title": "India weighs a decision on Sheikh Hasina’s return",
+  "dek": "An analysis describes the choice before New Delhi as high-stakes.",
+  "body": [
+   "Malay Mail published an analysis on 6 December asking whether Sheikh Hasina can return to Bangladesh and describing the decision before India as high-stakes.",
+   "Her status bears on India–Bangladesh relations, border security and trade."
+  ],
+  "watch": "Official statements from New Delhi and Dhaka.",
+  "src": [
+   [
+    "Malay Mail",
+    "https://www.malaymail.com/news/world/2026/12/06/can-sheikh-hasina-return-to-bangladesh-india-weighs-a-high-stakes-decision/246213"
+   ]
+  ]
+ },
+ {
+  "cat": "brief",
+  "region": "US economy",
+  "title": "Wage growth lags inflation",
+  "dek": "Pay is rising more slowly than prices, adding to the squeeze on households.",
+  "body": [
+   "24/7 Wall St reports that wage growth fell behind inflation of 3.8% in the latest data, so real incomes are slipping even as the Fed prepares to raise rates.",
+   "That limits how much further consumer spending can drive growth."
+  ],
+  "watch": "November CPI on 10 December and the next payroll and wage report.",
+  "src": [
+   [
+    "24/7 Wall St",
+    "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+   ]
+  ]
+ }
 ];
-
-const NEXT = ["Russia–Ukraine: talks, front lines and sanctions","US tariffs and the courts","Gold, the dollar and central bank buying","China’s economy and export controls","India–US trade and the rupee","Europe’s defence spending and energy security","Japan’s rate path and the yen","Red Sea and global shipping insurance"];
-
+const NEXT = [
+ "Fed decision and the 2027 dot plot (9 Dec)",
+ "US November CPI (10 Dec)",
+ "Russia–Ukraine talks and the G20",
+ "Iran blockade and Hormuz shipping",
+ "Chip export controls in the defence bill",
+ "OPEC+ quotas and the oil floor",
+ "India–US trade and the rupee",
+ "China’s economy and exports"
+];
 /* ===== END OF DAILY CONTENT ===== */
 </script>
 <script>
