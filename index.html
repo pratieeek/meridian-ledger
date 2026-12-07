@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Meridian Ledger — Daily geopolitics and global finance</title>
+<meta name="description" content="A daily brief on geopolitics and global finance by Prateek, with original research and analysis.">
+<meta property="og:title" content="The Meridian Ledger">
+<meta property="og:description" content="Daily geopolitics and global finance, read in five minutes.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@prati_eek">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%2310202C%27/%3E%3Cpath d=%27M32 12l5 20-5 20-5-20z%27 fill=%27%23FF6B5E%27/%3E%3C/svg%3E">
+<meta name="theme-color" content="#10202C">
+<link rel="canonical" href="https://pratieeek.github.io/meridian-ledger/">
+<meta property="og:url" content="https://pratieeek.github.io/meridian-ledger/">
+<meta property="og:image" content="https://pratieeek.github.io/meridian-ledger/og-image.png">
+<meta name="twitter:image" content="https://pratieeek.github.io/meridian-ledger/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EAEFF1;--card:#F6F9FA;--ink:#10202C;--muted:#4F6270;--rule:#B9C6CE;--sea:#1F5C7A;--signal:#B3261E;--serif:'Fraunces',Georgia,serif;--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0C1822;--card:#122230;--ink:#E8EEF2;--muted:#9DB0BC;--rule:#2A3F4E;--sea:#6FB3D2;--signal:#FF6B5E}}
+:root[data-theme="dark"]{--paper:#0C1822;--card:#122230;--ink:#E8EEF2;--muted:#9DB0BC;--rule:#2A3F4E;--sea:#6FB3D2;--signal:#FF6B5E}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:inherit}:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--signal);z-index:50}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;font-size:14px;color:var(--muted);border-bottom:1px solid var(--rule)}
+button{font:inherit;cursor:pointer;color:inherit}
+.pill{background:none;border:1px solid var(--rule);color:var(--ink);padding:4px 14px;border-radius:999px;font-size:14px}
+.pill:hover{border-color:var(--ink)}
+.mast{position:relative;text-align:center;padding:46px 0 30px;overflow:hidden}
+.mast svg{position:absolute;inset:0;width:100%;height:100%}
+.mast svg *{fill:none;stroke:var(--sea);stroke-width:1;opacity:.28;vector-effect:non-scaling-stroke}
+.mast .in{position:relative}
+.mast h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.6rem,9vw,6.4rem);line-height:.95;letter-spacing:-.02em;margin:0}
+.mast p{margin:14px auto 0;max-width:34rem;font-family:var(--serif);font-size:1.15rem;color:var(--muted)}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 0;border-top:3px double var(--ink);border-bottom:1px solid var(--ink);font-size:14px;font-weight:500}
+.tools{position:sticky;top:0;z-index:40;background:var(--paper);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--rule);background:none;border-radius:999px;padding:5px 15px;font-size:15px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.search{flex:1;min-width:180px;max-width:320px;padding:7px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+main{padding:30px 0 10px}
+.front{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.lead{padding-right:34px;border-right:1px solid var(--rule)}.side{padding-left:34px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--signal);margin-bottom:6px}
+.lead h2{font-family:var(--serif);font-weight:900;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.05;letter-spacing:-.015em;margin:0 0 14px}
+.dek{font-family:var(--serif);font-size:1.25rem;line-height:1.4;color:var(--muted);margin:0 0 16px}
+.lead .body{columns:2;column-gap:28px;font-family:var(--serif);font-size:1.02rem;line-height:1.7;text-align:justify;hyphens:auto}
+.lead .body p{margin:0 0 .9em}
+.lead .body p:first-child::first-letter{font-weight:900;float:left;font-size:3.6rem;line-height:.8;padding:6px 8px 0 0;color:var(--sea)}
+.meta{margin-top:12px;font-size:14px;color:var(--muted)}
+.src{font-size:14px;color:var(--muted)}
+h3.sec{font-family:var(--serif);font-size:1.7rem;font-weight:700;margin:0}
+.box{margin-top:20px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.box h5{margin:0 0 8px;font-family:var(--serif);font-size:1.1rem}
+.box ul{list-style:none;margin:0;padding:0;font-size:15px}
+.box li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--rule)}
+.box li:last-child{border:0}.box li span:last-child{text-align:right;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);margin:44px 0 0;padding-bottom:6px}
+.sechead span{font-size:14px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 34px;align-items:start}
+details.story{padding:16px 0;border-bottom:1px solid var(--rule)}
+details.story summary{list-style:none;cursor:pointer}
+details.story summary::-webkit-details-marker{display:none}
+.region{font-size:13px;font-weight:600;color:var(--sea)}
+.story h4{font-family:var(--serif);font-size:1.28rem;line-height:1.25;margin:2px 0 6px}
+.story .dek{font-size:1rem;margin:0}
+.more{font-size:14px;color:var(--sea);font-weight:600;margin-top:6px;display:block}
+.story[open] .more::after{content:"Show less"}.story:not([open]) .more::after{content:"Read analysis"}
+.full{margin-top:12px;font-family:var(--serif);font-size:1rem;line-height:1.7;animation:open .25s ease}
+@keyframes open{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.full p{margin:0 0 .8em}.full .watch{border-left:3px solid var(--signal);padding-left:12px;font-family:var(--sans);font-size:15px}
+mark{background:rgba(214,170,40,.45);color:inherit;border-radius:2px}
+#empty{display:none;text-align:center;padding:40px 0;color:var(--muted)}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:46px;padding:30px;background:var(--card);border:1px solid var(--rule);border-radius:6px}
+.panel h3{font-family:var(--serif);font-size:1.7rem;margin:0 0 10px}.panel p{margin:0 0 12px;color:var(--muted)}
+.contact{list-style:none;margin:0;padding:0}
+.contact li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}.contact li:last-child{border:0}
+.contact b{min-width:70px;font-weight:600}.contact a{color:var(--sea);text-underline-offset:3px;word-break:break-all}
+.btn{display:inline-block;margin-top:6px;padding:10px 20px;background:var(--ink);color:var(--paper);border-radius:4px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--sea)}
+footer{margin-top:46px;padding:18px 0 40px;border-top:3px double var(--ink);font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.tape{min-height:46px;border-bottom:1px solid var(--rule)}
+:root{--up:#1A7F4B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--up:#5AD19A}}
+:root[data-theme="dark"]{--up:#5AD19A}
+.lh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.lh h5{margin:0}
+.stat{font-size:13px;color:var(--muted)}
+.stat.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--up);margin-right:6px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.px{color:var(--ink);transition:color .3s}.px.fu{color:var(--up)}.px.fd{color:var(--signal)}
+.up{color:var(--up)}.down{color:var(--signal)}
+.tvbox{padding:10px 8px}.tvbox h5,.tvbox .note{padding:0 8px}
+@media (max-width:860px){.front{grid-template-columns:1fr}.lead{padding-right:0;border-right:0;padding-bottom:24px;border-bottom:1px solid var(--rule)}.side{padding-left:0;padding-top:6px}.cols{grid-template-columns:1fr}.panel{grid-template-columns:1fr;padding:22px}}
+@media (max-width:560px){.lead .body{columns:1}.wrap{padding:0 16px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.err{font-size:14px;line-height:1.5;color:var(--ink);margin:10px 0;padding:8px 12px;border-left:3px solid var(--signal);background:var(--card)}
+.err .pill{margin-left:6px;padding:2px 10px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:4px;z-index:100}
+.skip:focus{left:8px}
+@media print{#prog,.bar,.tape,.tools,.tvbox,#theme,.more{display:none!important}body{background:#fff;color:#000}details.story .full{display:block}.lead .body{columns:2}}
+
+.src{margin:8px 0 0;line-height:1.5}.src a{color:var(--sea);text-underline-offset:3px}.meta a{color:var(--sea);text-underline-offset:3px}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:16px;text-align:center">The Meridian Ledger needs JavaScript to show stories and live markets. Please enable it.</p></noscript>
+<div id="prog"></div>
+<div class="wrap">
+  <div class="bar"><span>Independent research and daily briefing</span><button id="theme" class="pill" type="button">Switch theme</button></div>
+  <header class="mast">
+    <svg viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="500" cy="130" rx="480" ry="125"/><ellipse cx="500" cy="130" rx="340" ry="125"/><ellipse cx="500" cy="130" rx="190" ry="125"/><ellipse cx="500" cy="130" rx="60" ry="125"/><line x1="20" y1="130" x2="980" y2="130"/><line x1="500" y1="0" x2="500" y2="260"/><path d="M40 70 Q500 20 960 70"/><path d="M40 190 Q500 240 960 190"/></svg>
+    <div class="in"><h1>The Meridian Ledger</h1><p>Where geopolitics meets the balance sheet. Read daily, in five minutes.</p></div>
+  </header>
+  <div class="dateline"><span id="today"></span><span id="issue"></span><span id="clock"></span><span>Edited by Prateek</span></div>
+  <div id="tvtape" class="tape" aria-label="Live market ticker"></div>
+  <div class="tools">
+    <div class="chips" role="group" aria-label="Filter stories" id="chips"></div>
+    <input class="search" id="q" type="search" placeholder="Search this issue" aria-label="Search this issue">
+    <button class="pill" id="toggle" type="button">Expand all</button>
+  </div>
+
+  <main id="main">
+    <section class="front" id="front"></section>
+    <div id="sections"></div>
+    <p id="empty">No stories match your search. Try a different word or choose “All”.</p>
+
+    <section class="panel" id="about">
+      <div>
+        <h3>About the research</h3>
+        <p>The Meridian Ledger is a daily brief on geopolitics and global finance, written and edited by Prateek. It follows how conflict, energy, trade and central bank policy move markets and shape policy.</p>
+        <p>Each story states what happened, why it matters and what to watch next, and names the sources it draws on.</p>
+        <a class="btn" href="https://x.com/prati_eek" target="_blank" rel="noopener noreferrer">Follow on X</a>
+      </div>
+      <div id="contact">
+        <h3>Contact</h3>
+        <ul class="contact">
+          <li><b>Name</b><span>Prateek</span></li>
+          <li><b>Email</b><a href="mailto:prateekrai607@gmail.com">prateekrai607@gmail.com</a></li>
+          <li><b>X</b><a href="https://x.com/prati_eek" target="_blank" rel="noopener noreferrer">x.com/prati_eek</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="yr"></span> The Meridian Ledger. Analysis only, not investment advice.</span><span>Built by Prateek</span></footer>
+</div>
+
+<script>
+/* ===== DAILY CONTENT: edit this part for each new issue (up to "END OF DAILY CONTENT") ===== */
+/* The Meridian Ledger: daily content.
+   Sources: give each story at least one link as [["Name","https://..."]]. */
+const ISSUE = 2;
+const ISSUE_DATE = "2026-12-07"; // YYYY-MM-DD, the date printed on the front page
+const CATS = { geo:"Geopolitics", fin:"Markets and finance", brief:"In brief" };
+const LEAD = {
+ "tag": "Lead analysis",
+ "region": "United States · Central banks",
+ "title": "The Fed is set to hike into a jobs slump",
+ "dek": "Payrolls fell in November, yet traders see almost no chance of a hold at Wednesday’s meeting.",
+ "body": [
+  "The US economy lost 6,000 jobs in November, against forecasts for a gain of roughly 80,000 to 90,000, according to the report released on 4 December. Unemployment edged down to 4.0%.",
+  "Even so, futures pricing on CME’s FedWatch tool put the odds of a quarter-point increase at the 8–9 December meeting at about 95%, with the rest on a half-point move and none on a hold. A quarter-point hike would lift the policy range from 3.75%–4.00% to 4.00%–4.25%, the second hike of 2026.",
+  "The reason is inflation. Reports cite October inflation at 3.8% and core PCE inflation at 3.3%, with wage growth trailing prices. Governor Christopher Waller has said a core CPI reading near 0.3% could justify considering a half-point hike.",
+  "What to watch: the Fed’s updated rate projections for 2027 (the dot plot), any dissents, and November CPI, which is released on Thursday 10 December, the morning after the decision. A hike into falling payrolls would signal that inflation is the Fed’s priority."
+ ],
+ "read": "4 min read",
+ "sources": [
+  [
+   "ABC News",
+   "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982"
+  ],
+  [
+   "Kalkine",
+   "https://kalkine.com/news/general-news/fed-december-preview-warsh-led-fomc-weighs-rate-hike-after-soft-jobs-data"
+  ],
+  [
+   "24/7 Wall St",
+   "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+  ],
+  [
+   "Babypips",
+   "https://www.babypips.com/news/headline-us-payrolls-fell-fed-rate-hike-locked-in-2026-12-07"
+  ]
+ ]
+};
+const STORIES = [
+ {
+  "cat": "geo",
+  "region": "Europe",
+  "title": "Allies press Moscow to name a date for peace talks",
+  "dek": "Britain, the EU and NATO say they are ready for talks; Russia has yet to agree.",
+  "body": [
+   "After a virtual meeting that included US envoys Jared Kushner and Steve Witkoff, the national security advisers of Britain, France, Germany, Italy and Poland, together with Ukrainian negotiators, called on Russia on 4 December to agree a date and engage meaningfully without further delay.",
+   "The appeal followed a Russian missile strike on residential buildings in Kyiv the same day. In November, US-mediated talks in the UAE produced no breakthrough, and Kyiv has rejected Moscow’s demand that it give up the rest of Donbas. Secretary of State Marco Rubio has voiced doubts about Russia’s commitment."
+  ],
+  "watch": "Whether Russia names a date, the next round of US-mediated talks, and further strikes on Ukrainian infrastructure.",
+  "src": [
+   [
+    "Malay Mail (AFP)",
+    "https://www.malaymail.com/news/world/2026/12/05/uk-eu-and-nato-urge-russia-to-begin-ukraine-peace-talks-without-delay/246006"
+   ],
+   [
+    "Al Jazeera",
+    "https://aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin"
+   ],
+   [
+    "Report.az",
+    "https://report.az/en/other-countries/rubio-voices-doubts-over-russia-s-commitment-to-ukraine-peace-talks"
+   ]
+  ]
+ },
+ {
+  "cat": "geo",
+  "region": "US–China",
+  "title": "Nvidia hearings put chip export controls back on the agenda",
+  "dek": "Lawmakers want tougher rules after the chief executive acknowledged that some chips reached China.",
+  "body": [
+   "Nvidia chief executive Jensen Huang testified in a closed-door House interview on 1 December and publicly before the Senate Banking Committee on 3 December. Lawmakers and news reports say he acknowledged that some of the company’s AI chips were smuggled into China, which he had previously denied. He maintains that Nvidia follows US export law and cannot control the supply chain after a sale.",
+   "Reports say the Justice Department has sent Nvidia subpoenas in related investigations. Members of both parties are calling for stronger controls, and several proposals could be attached to the year-end defence bill."
+  ],
+  "watch": "Whether export-control language is added to the defence bill, any enforcement action, and Beijing’s response.",
+  "src": [
+   [
+    "Axios",
+    "https://axios.com/2026/12/03/jensen-huang-hearing"
+   ],
+   [
+    "OPB",
+    "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/"
+   ],
+   [
+    "Roll Call",
+    "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
+   ],
+   [
+    "Boston Globe",
+    "https://bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing"
+   ]
+  ]
+ },
+ {
+  "cat": "geo",
+  "region": "Middle East",
+  "title": "Blockade squeezes Iran’s oil income",
+  "dek": "Analysts project Iranian crude revenue could reach zero by the end of December.",
+  "body": [
+   "According to a timeline built from NBC News and Kpler reporting, the US imposed a naval blockade on Iranian ports in April, lifted it in June after a memorandum of understanding, and reimposed it on 14 July. Kpler data show Iranian oil on the water outside the blockade fell to zero in mid-October.",
+   "Kpler projects that crude and condensate revenue could reach zero by mid-December, and US officials have pointed to the end of the month. Iran, meanwhile, keeps claiming mine strikes on tankers in Hormuz, which Reuters has said it could not verify."
+  ],
+  "watch": "Signs of Iranian concessions or escalation as revenue runs out, and any change in how the blockade is enforced.",
+  "src": [
+   [
+    "House of Saud (citing Kpler, NBC)",
+    "https://houseofsaud.com/ratcliffe-iran-oil-revenue-december-2026"
+   ],
+   [
+    "Energies Media",
+    "https://energiesmedia.com/brent-crude-oil-prices-hormuz/"
+   ]
+  ]
+ },
+ {
+  "cat": "fin",
+  "region": "Rates and currencies",
+  "title": "A hike with the 10-year near 5%: who feels it",
+  "dek": "Higher US yields tighten conditions for emerging markets, including India.",
+  "body": [
+   "With the Fed funds rate heading to 4.00%–4.25% and the 10-year Treasury yield reported near 5.1%, dollar assets pay more, which pulls capital away from emerging markets.",
+   "For India, the pressure shows up in the rupee and foreign portfolio flows. A stronger dollar also raises the cost of oil imports at a time when oil futures remain about 50% higher than at the start of the year."
+  ],
+  "watch": "The rupee, foreign investor flows and the Reserve Bank of India’s next policy statement.",
+  "src": [
+   [
+    "24/7 Wall St",
+    "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+   ],
+   [
+    "TT News",
+    "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+   ],
+   [
+    "Reserve Bank of India",
+    "https://www.rbi.org.in/"
+   ]
+  ]
+ },
+ {
+  "cat": "fin",
+  "region": "Energy",
+  "title": "Glut forecasts collide with Hormuz risk",
+  "dek": "Supply forecasts point to a surplus, yet oil futures are still about half higher than at the start of the year.",
+  "body": [
+   "The International Energy Agency projects a surplus of about 2 million barrels a day this quarter, and Goldman Sachs has flagged the risk of a glut as far out as 2027. That helps explain why Brent has not spiked despite attacks near Hormuz.",
+   "Bank of America says governments refilling war-depleted strategic reserves could add $10 to $20 a barrel next year. Brent open interest has also fallen to its lowest since September 2024, a sign of thin trading that can exaggerate price moves."
+  ],
+  "watch": "The monthly IEA and OPEC reports, strategic reserve purchases and Hormuz transit data.",
+  "src": [
+   [
+    "Energies Media",
+    "https://energiesmedia.com/brent-crude-oil-prices-hormuz/"
+   ],
+   [
+    "TT News",
+    "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+   ]
+  ]
+ },
+ {
+  "cat": "fin",
+  "region": "OPEC+",
+  "title": "OPEC+ deadlock leaves the oil floor in question",
+  "dek": "A split over output baselines could decide whether prices hold or fall.",
+  "body": [
+   "A report on 1 December described an OPEC+ deadlock, and oil fell sharply that day. Bloomberg Intelligence analysts say slow, disciplined output increases should support prices, but granting higher baselines to preserve unity could push prices lower.",
+   "Producers that want more revenue to fund government spending are the pressure point."
+  ],
+  "watch": "The next OPEC+ meeting, quota compliance and any change to baselines.",
+  "src": [
+   [
+    "Wisevoter",
+    "https://wisevoter.com/world/2026/12/03/oil-rises-us-iran-hormuz-tensions"
+   ],
+   [
+    "TT News",
+    "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+   ]
+  ]
+ },
+ {
+  "cat": "brief",
+  "region": "Middle East",
+  "title": "Israel says it killed a fifth Hamas military chief",
+  "dek": "The Gaza apartment strike came despite the ceasefire, Israel said.",
+  "body": [
+   "Malay Mail reported on 6 December that Israel said it killed a fifth Hamas military chief in an apartment strike in Gaza while the ceasefire remains in place.",
+   "Repeated strikes test the truce and raise the risk of retaliation."
+  ],
+  "watch": "Hamas’s response and whether mediators say the ceasefire still holds.",
+  "src": [
+   [
+    "Malay Mail",
+    "https://www.malaymail.com/news/world/2026/12/06/israel-says-it-killed-fifth-hamas-military-chief-in-gaza-apartment-strike-despite-ceasefire/246218"
+   ]
+  ]
+ },
+ {
+  "cat": "brief",
+  "region": "South Asia",
+  "title": "India weighs a decision on Sheikh Hasina’s return",
+  "dek": "An analysis describes the choice before New Delhi as high-stakes.",
+  "body": [
+   "Malay Mail published an analysis on 6 December asking whether Sheikh Hasina can return to Bangladesh and describing the decision before India as high-stakes.",
+   "Her status bears on India–Bangladesh relations, border security and trade."
+  ],
+  "watch": "Official statements from New Delhi and Dhaka.",
+  "src": [
+   [
+    "Malay Mail",
+    "https://www.malaymail.com/news/world/2026/12/06/can-sheikh-hasina-return-to-bangladesh-india-weighs-a-high-stakes-decision/246213"
+   ]
+  ]
+ },
+ {
+  "cat": "brief",
+  "region": "US economy",
+  "title": "Wage growth lags inflation",
+  "dek": "Pay is rising more slowly than prices, adding to the squeeze on households.",
+  "body": [
+   "24/7 Wall St reports that wage growth fell behind inflation of 3.8% in the latest data, so real incomes are slipping even as the Fed prepares to raise rates.",
+   "That limits how much further consumer spending can drive growth."
+  ],
+  "watch": "November CPI on 10 December and the next payroll and wage report.",
+  "src": [
+   [
+    "24/7 Wall St",
+    "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+   ]
+  ]
+ }
+];
+const NEXT = [
+ "Fed decision and the 2027 dot plot (9 Dec)",
+ "US November CPI (10 Dec)",
+ "Russia–Ukraine talks and the G20",
+ "Iran blockade and Hormuz shipping",
+ "Chip export controls in the defence bill",
+ "OPEC+ quotas and the oil floor",
+ "India–US trade and the rupee",
+ "China’s economy and exports"
+];
+/* ===== END OF DAILY CONTENT ===== */
+</script>
+<script>
+/* The Meridian Ledger: page logic. Content lives in data.js. */
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const srcLinks = list => list.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a>`).join(", ");
+const now = typeof ISSUE_DATE==="string" && ISSUE_DATE ? new Date(ISSUE_DATE+"T12:00:00") : new Date();
+$("today").textContent = now.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+$("issue").textContent = "Issue no. " + ISSUE;
+$("yr").textContent = now.getFullYear();
+const tick = () => { const d = new Date(), f = tz => d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:tz}); $("clock").textContent = "UTC " + f("UTC") + " · IST " + f("Asia/Kolkata"); };
+tick(); setInterval(tick, 20000);
+
+let cat = "all", term = "";
+$("chips").innerHTML = [["all","All"],...Object.entries(CATS)].map(([k,v]) => `<button class="chip" data-k="${k}" aria-pressed="${k==="all"}">${v}</button>`).join("");
+$("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if(!b) return; cat = b.dataset.k; document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c===b)); render(); });
+$("q").addEventListener("input", e => { term = e.target.value.trim().toLowerCase(); render(); });
+
+const hl = t => { if(!term) return esc(t); const re = new RegExp("(" + term.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")","gi"); return esc(t).replace(re,"<mark>$1</mark>"); };
+const matches = s => !term || [s.title,s.dek,s.region,s.body.join(" ")].join(" ").toLowerCase().includes(term);
+
+function storyHTML(s){ return `<details class="story"><summary><span class="region">${hl(s.region)}</span><h4>${hl(s.title)}</h4><p class="dek">${hl(s.dek)}</p><p class="src">Sources: ${srcLinks(s.src)}</p><span class="more"></span></summary><div class="full">${s.body.map(p=>`<p>${hl(p)}</p>`).join("")}<p class="watch"><b>What to watch:</b> ${hl(s.watch)}</p></div></details>`; }
+
+function render(){
+  let shown = 0;
+  $("sections").innerHTML = Object.entries(CATS).map(([k,label]) => {
+    const list = STORIES.filter(s => s.cat===k && (cat==="all"||cat===k) && matches(s));
+    shown += list.length;
+    return list.length ? `<div class="sechead" id="${k}"><h3 class="sec">${label}</h3><span>${list.length} ${list.length===1?"story":"stories"}</span></div><div class="cols">${list.map(storyHTML).join("")}</div>` : "";
+  }).join("");
+  const leadOK = (cat==="all"||cat==="geo"||cat==="fin") && matches({title:LEAD.title,dek:LEAD.dek,region:LEAD.region,body:LEAD.body});
+  $("front").style.display = leadOK ? "" : "none";
+  $("empty").style.display = (shown===0 && !leadOK) ? "block" : "none";
+  $("toggle").textContent = "Expand all";
+}
+
+$("front").innerHTML = `<article class="lead"><span class="tag">${esc(LEAD.tag)}</span><h2>${esc(LEAD.title)}</h2><p class="dek">${esc(LEAD.dek)}</p><div class="body">${LEAD.body.map(p=>`<p>${esc(p)}</p>`).join("")}</div><p class="meta">${esc(LEAD.region)} · ${esc(LEAD.read)} · Sources: ${srcLinks(LEAD.sources)}</p></article>
+<aside class="side" aria-label="Today at a glance"><h3 class="sec">Watchlist</h3>
+<div class="box"><div class="lh"><h5>Live feed</h5><span id="stat" class="stat">Connecting…</span></div><ul id="live"></ul><div class="err" id="liveMsg" style="display:none">Live prices could not load. This is usually an ad blocker, VPN or network restriction. <button class="pill" id="retry" type="button">Try again</button></div><p class="note">Updates every second. Gold is shown through PAXG, a gold-backed token that trades around the clock.</p></div>
+<div class="box tvbox"><h5>Global markets</h5><div id="tvq"></div><p class="note">Oil, indices, dollar and yields from TradingView. Some quotes can be delayed by the exchange.</p></div>
+<div class="box"><h5>Next on the desk</h5><ul>${NEXT.map(n=>`<li><span>${esc(n)}</span></li>`).join("")}</ul></div></aside>`;
+
+/* ===== Live markets ===== */
+function tv(el,file,cfg){el.innerHTML="";const box=document.createElement("div");box.className="tradingview-widget-container";const w=document.createElement("div");w.className="tradingview-widget-container__widget";box.appendChild(w);const sc=document.createElement("script");sc.src="https://s3.tradingview.com/external-embedding/embed-widget-"+file+".js";sc.async=true;sc.text=JSON.stringify(cfg);box.appendChild(sc);el.appendChild(box);}
+function mountTV(){
+  const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches, theme=dark?"dark":"light";
+  tv($("tvtape"),"ticker-tape",{symbols:[{proName:"TVC:UKOIL",title:"Brent"},{proName:"TVC:USOIL",title:"WTI"},{proName:"TVC:GOLD",title:"Gold"},{proName:"TVC:DXY",title:"Dollar index"},{proName:"TVC:US10Y",title:"US 10Y"},{proName:"FOREXCOM:SPXUSD",title:"S&P 500"},{proName:"NSE:NIFTY",title:"Nifty 50"},{proName:"FX_IDC:USDINR",title:"USD/INR"}],showSymbolLogo:false,colorTheme:theme,isTransparent:true,displayMode:"adaptive",locale:"en"});
+  tv($("tvq"),"market-quotes",{width:"100%",height:430,symbolsGroups:[{name:"Energy and metals",symbols:[{name:"TVC:UKOIL",displayName:"Brent crude"},{name:"TVC:USOIL",displayName:"WTI crude"},{name:"TVC:GOLD",displayName:"Gold"}]},{name:"Rates and currencies",symbols:[{name:"TVC:US10Y",displayName:"US 10-year yield"},{name:"TVC:DXY",displayName:"Dollar index"},{name:"FX_IDC:USDINR",displayName:"USD/INR"}]},{name:"Equities",symbols:[{name:"FOREXCOM:SPXUSD",displayName:"S&P 500"},{name:"NSE:NIFTY",displayName:"Nifty 50"}]}],showSymbolLogo:false,colorTheme:theme,isTransparent:true,locale:"en"});
+  setTimeout(checkTV,12000);
+}
+const LIVE=[["BTC","Bitcoin","bitcoin"],["ETH","Ethereum","ethereum"],["PAXG","Gold (PAXG)","pax-gold"]];
+$("live").innerHTML=LIVE.map(l=>`<li id="r-${l[0]}"><span>${l[1]}</span><span><b class="px">–</b> <small class="ch"></small></span></li>`).join("");
+const SOURCES=["Binance","Coinbase"], last={}, prev={};
+let ws, srcIdx=0, gotData=false, liveAt=0, wd, retryT;
+const setStat=(t,on)=>{$("stat").textContent=t;$("stat").className="stat"+(on?" on":"");};
+const showMsg=v=>{$("liveMsg").style.display=v?"block":"none";};
+function paint(key,price,pct,label){
+  const li=$("r-"+key); if(!li||!isFinite(price)) return;
+  const px=li.querySelector(".px"),ch=li.querySelector(".ch"),live=label.indexOf("Live")===0;
+  px.textContent="$"+price.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+  if(prev[key]!=null&&price!==prev[key]){px.className="px "+(price>prev[key]?"fu":"fd");setTimeout(()=>px.className="px",600);}
+  prev[key]=price; last[key]=Date.now();
+  ch.textContent=(pct>=0?"+":"")+pct.toFixed(2)+"%";ch.className="ch "+(pct>=0?"up":"down");
+  if(live){liveAt=Date.now();gotData=true;}
+  if(live||Date.now()-liveAt>20000){setStat(label+" · "+new Date().toLocaleTimeString("en-GB"),live);}
+  showMsg(false);
+}
+/* Source chain: Binance, then Coinbase, then a slower CoinGecko poll (see poll below). */
+function connect(){
+  clearTimeout(wd);clearTimeout(retryT);
+  if(ws){ws.onclose=ws.onerror=ws.onmessage=null;try{ws.close();}catch(e){}}
+  if(srcIdx>=SOURCES.length){srcIdx=0;retryT=setTimeout(connect,60000);return;}
+  const name=SOURCES[srcIdx];let moved=false;
+  const fail=()=>{if(moved)return;moved=true;if(gotData){gotData=false;srcIdx=0;retryT=setTimeout(connect,3000);return;}srcIdx++;connect();};
+  try{
+    if(name==="Binance"){
+      ws=new WebSocket("wss://stream.binance.com:9443/stream?streams="+LIVE.map(l=>l[0].toLowerCase()+"usdt@miniTicker").join("/"));
+      ws.onmessage=e=>{const d=JSON.parse(e.data).data;if(!d)return;const c=+d.c,o=+d.o;paint(d.s.replace("USDT",""),c,(c-o)/o*100,"Live · Binance");};
+    }else{
+      ws=new WebSocket("wss://ws-feed.exchange.coinbase.com");
+      ws.onopen=()=>ws.send(JSON.stringify({type:"subscribe",product_ids:["BTC-USD","ETH-USD"],channels:["ticker"]}));
+      ws.onmessage=e=>{const d=JSON.parse(e.data);if(d.type!=="ticker")return;const p=+d.price,o=+d.open_24h;paint(d.product_id.split("-")[0],p,(p-o)/o*100,"Live · Coinbase");};
+    }
+    ws.onerror=fail;ws.onclose=fail;
+    wd=setTimeout(()=>{if(!gotData)fail();},8000);
+  }catch(e){fail();}
+}
+async function poll(){
+  try{
+    const r=await fetch("https://api.coingecko.com/api/v3/simple/price?ids="+LIVE.map(l=>l[2]).join(",")+"&vs_currencies=usd&include_24hr_change=true");
+    if(!r.ok)throw new Error("status "+r.status);
+    const j=await r.json();
+    LIVE.forEach(l=>{const d=j[l[2]];if(d&&(!last[l[0]]||Date.now()-last[l[0]]>20000))paint(l[0],d.usd,d.usd_24h_change||0,"Delayed · CoinGecko");});
+  }catch(e){if(!Object.keys(last).length){setStat("Offline",false);showMsg(true);}}
+}
+function startLive(){connect();poll();setInterval(poll,30000);}
+$("retry").addEventListener("click",()=>{srcIdx=0;showMsg(false);setStat("Connecting…",false);connect();poll();});
+function checkTV(){["tvtape","tvq"].forEach(id=>{const el=$(id);if(el&&!el.querySelector("iframe")&&!el.querySelector(".tv-err"))el.insertAdjacentHTML("beforeend",'<p class="err tv-err">Market widgets could not load. An ad blocker or network restriction may be blocking TradingView.</p>');});}
+$("toggle").addEventListener("click", () => { const all = [...document.querySelectorAll("details.story")], open = all.some(d=>!d.open); all.forEach(d => d.open = open); $("toggle").textContent = open ? "Collapse all" : "Expand all"; });
+
+window.addEventListener("scroll", () => { const h = document.documentElement; $("prog").style.width = (h.scrollTop / Math.max(1,h.scrollHeight - h.clientHeight) * 100) + "%"; }, {passive:true});
+
+const root = document.documentElement;
+try { const t = localStorage.getItem("ml-theme"); if(t) root.dataset.theme = t; } catch(e){}
+$("theme").addEventListener("click", () => { const dark = root.dataset.theme ? root.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches; root.dataset.theme = dark ? "light" : "dark"; try{ localStorage.setItem("ml-theme", root.dataset.theme); }catch(e){} mountTV(); });
+render(); mountTV(); startLive();
+
+</script>
+<script>
+window.addEventListener("load",function(){
+  if(typeof STORIES==="undefined"||!document.querySelector(".lead")){
+    var d=document.createElement("div");
+    d.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:999;background:#B3261E;color:#fff;padding:12px 16px;border-radius:6px;font:15px/1.5 system-ui,sans-serif";
+    d.textContent="Part of the page did not load. Reload with Ctrl+Shift+R. If this stays, open the browser console (F12) and check for errors.";
+    document.body.appendChild(d);
+  }
+});
+</script>
+</body>
+</html>
