@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://pratieeek.github.io/meridian-ledger/sitemap.xml
