@@ -560,21 +560,33 @@ a.pill.ibtn{display:inline-flex;align-items:center;justify-content:center}
    messages will reach your inbox without the reader opening an email app. Leave it empty to use email links. */
 const CATS = { geo:"Geopolitics", fin:"Markets and finance", brief:"In brief" };
 const ISSUES = [
- {
+  {
  "issue": 10,
  "date": "2026-12-23",
  "takeaways": [
   "Tanker attacks in the Gulf pushed Brent above $93 after a 3% rally; Trump ruled out immediate action against Iran.",
-  "China warned of countermeasures over proposed US chip restrictions; Europe signalled it will defend its interests.",
-  "EU transferred nearly €10bn to Ukraine; IMF approved about $1.6bn more as funding needs climb.",
-  "Gold eased near $3,595/oz while container shipping costs rose again."
+  "China warned of countermeasures over US chip restrictions; Wall Street chip stocks slid, Nasdaq fell 1.08%.",
+  "Sensex and Nifty slipped again as oil, a dollar above 106 and US yields above 5% squeezed India; rupee near 92.9.",
+  "EU sent nearly €10bn to Ukraine and the IMF added $1.6bn, even as Kyiv's funding gap climbed."
  ],
- "snapshotNote": "Early Wednesday levels, 23 Dec 2026",
+ "snapshotNote": "Wednesday 23 Dec: India intraday, US Tuesday close, oil early levels",
  "snapshot": [
   [
+   "Sensex",
+   "about 82,564",
+   "-0.32% noon",
+   "down"
+  ],
+  [
+   "Nifty 50",
+   "about 25,373",
+   "-0.36% noon",
+   "down"
+  ],
+  [
    "Brent crude",
-   "$93.3-93.9",
-   "-0.6% after +3% Tue",
+   "about $93.4",
+   "-0.5% after +3%",
    "down"
   ],
   [
@@ -584,60 +596,127 @@ const ISSUES = [
    "down"
   ],
   [
-   "Gold",
-   "$3,594.62/oz",
-   "lower on week",
+   "Nasdaq",
+   "24,745.98",
+   "-1.08% Tue",
    "down"
   ],
   [
-   "EU gas TTF",
-   "€70.35/MWh",
-   "lower on week",
+   "USD/INR",
+   "about 92.9",
+   "rupee weaker",
    "down"
-  ],
-  [
-   "Container index",
-   "$4,609/40ft",
-   "higher on week",
-   "up"
   ]
  ],
  "lead": {
   "tag": "Wednesday lead",
-  "region": "Energy · Gulf · Markets",
-  "title": "Gulf tanker attacks lift oil as chip clash widens",
-  "dek": "Shipping strikes keep Brent near $94 even as Washington signals no immediate escalation, while US chip curbs draw pushback from Beijing and Brussels.",
+  "region": "Energy · Gulf · India",
+  "title": "Oil shock returns: Gulf attacks lift Brent, squeeze India",
+  "dek": "Shipping strikes keep Brent near $94, and for the world's third-largest oil importer that means inflation, a weaker rupee and foreign money heading for the door.",
   "body": [
-   "Oil held near its highest in almost three weeks on Wednesday after a fresh wave of attacks on tankers and energy facilities in the Gulf. Brent traded around $93.3-93.9 a barrel after settling 3.6% higher on Tuesday, with WTI above $84. Iran's Revolutionary Guards said four tankers caught fire in the Strait of Hormuz, and further incidents were reported in Iraqi waters and near the UAE.",
-   "President Trump, after meeting Israeli Prime Minister Gadi Eisenkot, said the US plans no immediate action against Iran, which trimmed prices from Tuesday's peak. But with the US-Iran war nearing its 11th month, Tehran's campaign against shipping threatens the recovery that had returned oil flows close to prewar levels, and challenges forecasts of a global surplus next year. ANZ sees Brent potentially above $100 even without further escalation; Goldman Sachs has raised its December Brent forecast to $105.",
-   "The second front is technology. China warned it would take countermeasures if Washington proceeds with proposed restrictions on advanced chip sales, and the European Commission signalled readiness to defend European interests against the legislation's extraterritorial reach. Trump declined to say whether he would sign the bill, leaving allies and rivals alike guessing.",
-   "In Europe, the EU transferred nearly €10 billion to Ukraine under its support-loan programme and the IMF approved about $1.6 billion in additional financing, while warning Ukraine's 2026-2029 funding gap has climbed to $165.5 billion.",
-   "What to watch: Hormuz shipping traffic, US inventory data due Wednesday, and whether the chip bill moves. Energy risk premium is back; this is analysis, not a forecast."
+   "Oil held near its highest in almost three weeks on Wednesday after a fresh wave of attacks on tankers and energy facilities in the Gulf. Brent traded around $93.4 a barrel after settling 3.6% higher on Tuesday at $93.90, with WTI above $84. Iran's Revolutionary Guards said tankers caught fire in the Strait of Hormuz, Yemen's Houthis said they attacked Saudi energy facilities, and further incidents were reported in Iraqi waters.",
+   "President Trump, after meeting Israeli Prime Minister Gadi Eisenkot, said the US plans no immediate action against Iran, which trimmed prices from Tuesday's peak. But with the US-Iran war nearing its 11th month, Tehran's campaign against shipping threatens the recovery that had returned oil flows close to prewar levels. ANZ sees Brent potentially above $100 even without further escalation; Goldman Sachs has raised its December Brent forecast to $105.",
+   "For India the bill arrives quickly. Higher oil adds to inflation for the world's third-largest importer and shapes the RBI's path, Reuters noted, as the Sensex and Nifty slid for a third session to one-month lows. Foreign investors sold Rs 2,534 crore on Tuesday while domestic investors bought Rs 3,331 crore, and monthly foreign inflows have moderated to $3.6 billion in December from a record $16.7 billion in November.",
+   "The squeeze is triple: Brent above $93, the dollar index above 106 and the US 10-year yield above 5%. The rupee opened weaker near 92.91 per dollar after closing Tuesday at 92.79. Analysts say there is little incentive for foreign investors to buy India aggressively while US yields stay this high.",
+   "What to watch: Hormuz shipping traffic, US PCE inflation data due Wednesday evening IST, and whether Brent holds above $90. Energy risk premium is back; this is analysis, not a forecast."
   ],
   "sources": [
+   [
+    "Reuters",
+    "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+   ],
    [
     "Economic Times",
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-23-brent-crude-below-94-but-relentless-attacks-raise-supply-worries-what-are-experts-saying/articleshow/136967223.cms"
    ],
    [
-    "Reuters via Zaobao",
-    "https://www.zaobao.com.sg/en/finance/world/middle-east-attacks-send-crude-oil-futures-more-3-us93-barrel"
+    "HDFC Sky",
+    "https://hdfcsky.com/news/pre-open-points-to-lower-start-as-oil-weighs-dec-23-2026"
    ],
    [
-    "CNBC TV18",
-    "https://www.tradingview.com/news/cnbctv:8133ebe39094b:0/"
+    "Informist",
+    "https://informistmedia.com/MoneyWire/67324/india-stocks-outlook-indices-seen-consolidating-macro-cues-in-focus"
    ]
   ]
  },
  "stories": [
   {
    "cat": "geo",
-   "region": "China · US · Chips",
-   "title": "Beijing warns retaliation over US chip bills",
-   "dek": "China's commerce ministry threatened countermeasures; Europe also pushed back.",
+   "region": "Gulf",
+   "title": "Tankers burn again as Hormuz risk premium rebuilds",
+   "dek": "Attacks spread from Hormuz to Iraqi waters and Saudi facilities.",
    "body": [
-    "Proposed US restrictions on advanced semiconductor sales drew warnings from Beijing and Brussels on Tuesday, widening a technology rift that now affects allies as well as rivals."
+    "Iran's Revolutionary Guards said tankers caught fire in the Strait of Hormuz on Tuesday, while Houthis claimed attacks on Saudi energy facilities, sending Brent up more than 3% in a session.",
+    "The UN has reported significant progress in talks with Iran on a mechanism to restore safe commercial shipping through Hormuz, even as US Central Command says it has redirected 175 vessels attempting to run the blockade of Iran since July and disabled eight that refused to comply."
    ],
+   "watch": "Verified vessel details, UN shipping mechanism, and Hormuz traffic levels.",
+   "src": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+    ],
+    [
+     "Informist",
+     "https://informistmedia.com/MoneyWire/67324/india-stocks-outlook-indices-seen-consolidating-macro-cues-in-focus"
+    ],
+    [
+     "Economic Times",
+     "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-23-brent-crude-below-94-but-relentless-attacks-raise-supply-worries-what-are-experts-saying/articleshow/136967223.cms"
+    ]
+   ]
+  },
+  {
+   "cat": "geo",
+   "region": "US · Iran",
+   "title": "Trump rules out immediate Iran action, for now",
+   "dek": "No immediate strikes, but defence funding fight deepens in Washington.",
+   "body": [
+    "Trump said no immediate action is planned against Iran after meeting Eisenkot, easing oil from its peak.",
+    "At home, the Senate failed to advance the $1.1 trillion defence authorisation bill amid Democratic opposition, and Trump attacked Democrats for blocking annual defence funding."
+   ],
+   "watch": "Any change in US posture and the defence bill's path.",
+   "src": [
+    [
+     "Informist",
+     "https://informistmedia.com/MoneyWire/67324/india-stocks-outlook-indices-seen-consolidating-macro-cues-in-focus"
+    ],
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/pre-open-points-to-lower-start-as-oil-weighs-dec-23-2026"
+    ]
+   ]
+  },
+  {
+   "cat": "geo",
+   "region": "China · US · Chips",
+   "title": "Beijing warns retaliation over US chip curbs",
+   "dek": "House backs crackdown; Trump stops short of endorsing it.",
+   "body": [
+    "China's commerce ministry threatened countermeasures if Washington proceeds with restrictions on advanced chip sales, and Europe signalled it will defend its interests.",
+    "Trump declined to say whether he would sign the legislation, saying he is still examining it — enough to lift Asian markets on Wednesday after Wall Street's chip-led slide."
+   ],
+   "watch": "Whether Trump signs, and China's response if he does.",
+   "src": [
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/pre-open-points-to-lower-start-as-oil-weighs-dec-23-2026"
+    ],
+    [
+     "NRB",
+     "https://nrb.bg/en/2026-12-23-geopolitics-barometer-gulf-tanker-attacks-lift-oil-as-chip-clash/"
+    ]
+   ]
+  },
+  {
+   "cat": "geo",
+   "region": "Ukraine · EU",
+   "title": "EU sends €10bn to Kyiv as IMF adds $1.6bn",
+   "dek": "Support continues, funding gap keeps growing.",
+   "body": [
+    "The EU transferred nearly €10 billion to Ukraine under its support-loan programme and the IMF approved about $1.6 billion in additional financing.",
+    "The IMF warned Ukraine's 2026-2029 funding gap has climbed to $165.5 billion, underlining how much of Kyiv's war economy now depends on external lifelines."
+   ],
+   "watch": "Next disbursements and donor commitments for 2027.",
    "src": [
     [
      "NRB",
@@ -646,14 +725,125 @@ const ISSUES = [
    ]
   },
   {
-   "cat": "fin",
-   "region": "Ukraine · EU · IMF",
-   "title": "€10bn EU transfer lands as IMF adds $1.6bn",
-   "dek": "Support continues, but Kyiv's funding gap keeps growing.",
+   "cat": "geo",
+   "region": "Pakistan · Afghanistan",
+   "title": "Pakistan strikes in Afghanistan kill at least 12, Taliban say",
+   "dek": "Cross-border tension flares again.",
    "body": [
-    "The EU transferred nearly €10 billion to Ukraine and the IMF approved about $1.6 billion more, while warning the 2026-2029 funding gap has reached $165.5 billion."
+    "Pakistani air strikes hit three civilian homes in neighbouring Afghanistan, the Taliban government said on Wednesday, killing at least 12 people and injuring 20.",
+    "The strikes risk another round of retaliation along a border that has seen repeated clashes this year."
    ],
+   "watch": "Taliban response and any mediation efforts.",
    "src": [
+    [
+     "RealFeed",
+     "https://realfeed.in/hourly-brief-wed-23-dec-12-45-pm-ist/"
+    ]
+   ]
+  },
+  {
+   "cat": "fin",
+   "region": "India · Markets",
+   "title": "Sensex, Nifty slip a third day; no Santa rally yet",
+   "dek": "Oil, dollar and yields take the upper hand from the bulls.",
+   "body": [
+    "The Sensex was down about 268 points at noon and the Nifty below 25,400, extending December losses to about 2.6% after November's strongest month in over six years.",
+    "Foreign investors sold Rs 2,534 crore on Tuesday; domestic investors bought Rs 3,331 crore. Cipla and Eternal rose while Tech Mahindra, IndiGo and Maruti fell."
+   ],
+   "watch": "US PCE data Wednesday evening and foreign flows into year-end.",
+   "src": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+    ],
+    [
+     "Asianet Newsable",
+     "https://newsable.asianetnews.com/amp/business/indian-markets-face-selling-pressure-amidst-global-macroeconomic-woes-articleshow-n0nglu5"
+    ],
+    [
+     "Zee Business",
+     "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-250-points-nifty-slips-below-25400-maruti-hdfc-top-losers-407525"
+    ]
+   ]
+  },
+  {
+   "cat": "fin",
+   "region": "Wall Street",
+   "title": "Nasdaq falls 1.08% as chip stocks slide",
+   "dek": "Nvidia down 4.6% on downgrade and export-control fears.",
+   "body": [
+    "US equities ended lower on Tuesday, snapping a four-session winning streak. The Nasdaq fell 1.08% to 24,745.98, the S&P 500 fell 0.42% and the Dow was flat.",
+    "Nvidia fell 4.6% after a broker downgraded its credit rating to AA-, adding to pressure from the proposed chip export-control legislation."
+   ],
+   "watch": "Chip bill progress and PCE inflation print.",
+   "src": [
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/pre-open-points-to-lower-start-as-oil-weighs-dec-23-2026"
+    ],
+    [
+     "Informist",
+     "https://informistmedia.com/MoneyWire/67324/india-stocks-outlook-indices-seen-consolidating-macro-cues-in-focus"
+    ]
+   ]
+  },
+  {
+   "cat": "fin",
+   "region": "Currencies · Rates",
+   "title": "Dollar above 106, US 10-year above 5%, rupee near 93",
+   "dek": "The triple squeeze on emerging markets.",
+   "body": [
+    "The dollar index stayed firm above 106.15 and the US 10-year yield rose for a fifth session above 5%, a two-week high.",
+    "The rupee opened at 92.91 per dollar after closing Tuesday at 92.79, its weakest in weeks, as oil and outflows weighed. Markets expect the Fed to raise rates again, with about 83% pricing a 25bp hike."
+   ],
+   "watch": "PCE data and Fed expectations for 2027.",
+   "src": [
+    [
+     "Zee Business",
+     "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-250-points-nifty-slips-below-25400-maruti-hdfc-top-losers-407525"
+    ],
+    [
+     "Informist",
+     "https://informistmedia.com/MoneyWire/67324/india-stocks-outlook-indices-seen-consolidating-macro-cues-in-focus"
+    ]
+   ]
+  },
+  {
+   "cat": "fin",
+   "region": "Asia",
+   "title": "Hang Seng jumps 2.4%, Nikkei slips as Asia splits",
+   "dek": "Trump's chip hesitation helps some, oil hurts others.",
+   "body": [
+    "Asian markets traded mixed: Hong Kong's Hang Seng advanced 2.4% and South Korea's Kospi rose 0.7%, while Japan's Nikkei slipped 1.1% and Taiwan fell nearly 3%.",
+    "MSCI's Asia-Pacific index outside Japan gained 0.07% as Trump's softer chip comments eased retaliation fears."
+   ],
+   "watch": "China stimulus signals and Taiwan chip names.",
+   "src": [
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/pre-open-points-to-lower-start-as-oil-weighs-dec-23-2026"
+    ],
+    [
+     "Asianet Newsable",
+     "https://newsable.asianetnews.com/amp/business/indian-markets-face-selling-pressure-amidst-global-macroeconomic-woes-articleshow-n0nglu5"
+    ]
+   ]
+  },
+  {
+   "cat": "fin",
+   "region": "Commodities",
+   "title": "Gold eases below $3,620 as yields bite",
+   "dek": "Safe haven loses to 5% Treasuries, for now.",
+   "body": [
+    "Gold fell for a third session below $3,620 an ounce to a three-week low, and silver dropped below $42, even as Gulf risk rose.",
+    "On MCX, gold traded near Rs 1,24,267 per 10 grams and silver near Rs 1,46,800 per kg. Container shipping costs, meanwhile, climbed again to $4,609 per 40ft."
+   ],
+   "watch": "Real yields and Hormuz headlines.",
+   "src": [
+    [
+     "Zee Business",
+     "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-250-points-nifty-slips-below-25400-maruti-hdfc-top-losers-407525"
+    ],
     [
      "NRB",
      "https://nrb.bg/en/2026-12-23-geopolitics-barometer-gulf-tanker-attacks-lift-oil-as-chip-clash/"
@@ -662,23 +852,104 @@ const ISSUES = [
   },
   {
    "cat": "brief",
-   "region": "Markets",
-   "title": "Gold eases, shipping costs climb",
-   "dek": "Gold near $3,595/oz; container index up to $4,609.",
+   "region": "India",
+   "title": "Citi commits $400m to NaBFID for solar and storage",
+   "dek": "Clean-energy finance keeps flowing despite oil shock.",
    "body": [
-    "Gold slipped on the week even as Gulf risk rose, while the Drewry container index climbed, signalling freight stress returning."
+    "Citigroup committed $400 million to India's National Bank for Financing Infrastructure and Development for solar power and battery storage."
    ],
+   "watch": "Project pipeline and disbursement pace.",
    "src": [
     [
-     "NRB",
-     "https://nrb.bg/en/2026-12-23-geopolitics-barometer-gulf-tanker-attacks-lift-oil-as-chip-clash/"
+     "RealFeed",
+     "https://realfeed.in/hourly-brief-wed-23-dec-12-45-pm-ist/"
+    ]
+   ]
+  },
+  {
+   "cat": "brief",
+   "region": "India · Parliament",
+   "title": "GST amendment Bills before Lok Sabha",
+   "dek": "Winter Session Day 3.",
+   "body": [
+    "Three GST amendment Bills were before the Lok Sabha on Day 3 of the Winter Session, with debate continuing through Wednesday's sitting."
+   ],
+   "watch": "Vote outcome and rate-change details.",
+   "src": [
+    [
+     "RealFeed",
+     "https://realfeed.in/hourly-brief-wed-23-dec-12-45-pm-ist/"
+    ]
+   ]
+  },
+  {
+   "cat": "brief",
+   "region": "Companies",
+   "title": "Maruti warns supplier fire hits FY27 output",
+   "dek": "About 35,000 units at risk.",
+   "body": [
+    "Maruti Suzuki expects production for 2026-27 to be affected by around 35,000 units following a fire at a supplier. NBCC, meanwhile, received work orders worth Rs 1,868 crore and Rs 207 crore."
+   ],
+   "watch": "Supplier recovery timeline.",
+   "src": [
+    [
+     "HDFC Sky",
+     "https://hdfcsky.com/news/pre-open-points-to-lower-start-as-oil-weighs-dec-23-2026"
+    ]
+   ]
+  },
+  {
+   "cat": "brief",
+   "region": "Regulation",
+   "title": "SEBI eases disclosure for high-risk FPIs",
+   "dek": "One less hurdle for foreign money.",
+   "body": [
+    "SEBI on Tuesday approved removal of an additional disclosure framework for high-risk foreign portfolio investors, a small easing as inflows slow."
+   ],
+   "watch": "Whether FPI flows respond in January.",
+   "src": [
+    [
+     "Informist",
+     "https://informistmedia.com/MoneyWire/67324/india-stocks-outlook-indices-seen-consolidating-macro-cues-in-focus"
+    ]
+   ]
+  },
+  {
+   "cat": "brief",
+   "region": "Calendar",
+   "title": "Markets shut Friday for Christmas",
+   "dek": "Thin year-end trading ahead.",
+   "body": [
+    "Banks and markets are shut on Friday 25 December for Christmas. US PCE inflation data is due at 7pm IST on Wednesday."
+   ],
+   "watch": "PCE print reaction Thursday.",
+   "src": [
+    [
+     "RealFeed",
+     "https://realfeed.in/hourly-brief-wed-23-dec-12-45-pm-ist/"
+    ]
+   ]
+  },
+  {
+   "cat": "brief",
+   "region": "India",
+   "title": "Kisan Diwas; Modi addresses Hapur rally",
+   "dek": "Farmers' Day politics.",
+   "body": [
+    "Wednesday is Kisan Diwas, National Farmers' Day, and Prime Minister Modi was due to address a farmers' rally at Hapur in the afternoon."
+   ],
+   "watch": "Any farm-policy announcements.",
+   "src": [
+    [
+     "RealFeed",
+     "https://realfeed.in/hourly-brief-wed-23-dec-12-45-pm-ist/"
     ]
    ]
   }
  ],
- "next": "Thursday: Hormuz traffic, US inventories, chip bill signals."
+ "next": "Thursday: US PCE reaction, Hormuz traffic, chip bill signals, thin pre-Christmas trading."
 },
- {
+{
   "issue": 9,
   "date": "2026-12-14",
   "takeaways": [
